@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timur Filippskiy | Contact</title>
+</head>
+<body bgcolor="white" text="black" link="blue" vlink="purple">
+    <header>
+        <nav>
+            <a href="../index.html">Home</a> |
+            <a href="./contact.html">Contact</a> |
+            <a href="./gallery.html">Gallery</a>
+        </nav>
+    </header>
+
+    <h1>Contact</h1>
+
+    <h2>Where to find me</h2>
+    <ul>
+        <li><b>Email:</b> <a href="mailto:example@example.com">example@example.com</a></li>
+        <li><b>Telegram:</b> <a href="https://t.me/Kyrylo_Budanov_Official" target="_blank">@me</a></li>
+        <li><b>GitHub:</b> <a href="https://github.com/koumorinei" target="_blank">koumorinei</a></li>
+    </ul>
+
+    <h2>Send me a message</h2>
+    <form>
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name" placeholder="Your name"><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" placeholder="you@example.com"><br><br>
+
+        <p>Preferred way to reply:</p>
+        <input type="radio" id="reply-email" name="reply" value="email">
+        <label for="reply-email">Email</label><br>
+        <input type="radio" id="reply-telegram" name="reply" value="telegram">
+        <label for="reply-telegram">Telegram</label><br><br>
+
+        <label for="call-date">Preferred date for a call:</label><br>
+        <input type="date" id="call-date" name="call-date"><br><br>
+
+        <label for="message">Message:</label><br>
+        <textarea id="message" name="message" rows="5" cols="40" placeholder="Write your message here"></textarea><br><br>
+
+        <input type="checkbox" id="agree" name="agree">
+        <label for="agree">I agree to be contacted back</label><br><br>
+
+        <input type="submit" value="Send">
+        <input type="reset" value="Clear">
+    </form>
+</body>
+</html>
